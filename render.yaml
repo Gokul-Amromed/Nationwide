@@ -1,10 +1,1 @@
-services:
-  - type: web
-    name: nationwide
-    env: java
-    plan: free
-    buildCommand: "./mvnw clean package -DskipTests"
-    startCommand: "java -jar target/patient-automation-0.0.1-SNAPSHOT.jar"
-    envVars:
-      - key: PORT
-        value: 8080
+
